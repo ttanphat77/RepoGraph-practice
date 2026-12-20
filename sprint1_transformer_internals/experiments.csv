@@ -1,0 +1,6 @@
+exp_id,sprint,model_or_method,cv_score,private_lb,notes
+exp01,sprint1,logit_entropy_lgbm,,,Baseline 1 zero-training
+exp02,sprint1,deberta_v3_large,,,Baseline 2 encoder-only
+exp03,sprint1,decoder_lora_last_token,,,Pooling ablation
+exp04,sprint1,decoder_lora_mean_pool,,,Pooling ablation
+exp05,sprint1,decoder_lora_attn_pool,,,Pooling ablation
